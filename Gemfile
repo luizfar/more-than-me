@@ -1,6 +1,6 @@
 source 'https://rubygems.org'
 
-gem 'rails', '3.2.11'
+gem 'rails', '8.1.3'
 
 # Bundle edge Rails instead:
 # gem 'rails', :git => 'git://github.com/rails/rails.git'
@@ -11,15 +11,15 @@ gem 'devise'
 gem 'oauth2'
 gem 'compass-rails'
 gem 'zurb-foundation'
-gem 'activemerchant', '~> 1.20.3'
-gem 'money', '3.7.1'
+gem 'activemerchant', '~> 1.137.0'
+gem 'money', '7.0.2'
 gem 'uuid'
 
 # Gems used only for assets and not required
 # in production environments by default.
 group :assets do
-  gem 'sass-rails',   '~> 3.2.4'
-  gem 'coffee-rails', '~> 3.2.1'
+  gem 'sass-rails',   '~> 6.0.0'
+  gem 'coffee-rails', '~> 5.0.0'
 
   # See https://github.com/sstephenson/execjs#readme for more supported runtimes
   # gem 'therubyracer'
@@ -28,7 +28,7 @@ group :assets do
 end
 
 group :test, :development do
-  gem "rspec-rails", "~> 2.0"
+  gem "rspec-rails", "~> 2.99"
   gem "factory_girl_rails"
 end
 
